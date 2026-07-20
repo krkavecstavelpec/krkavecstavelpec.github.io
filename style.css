@@ -6,10 +6,10 @@ body {
     font-family: 'Figtree', sans-serif;
     font-weight: 300;
     background-color: black;
-    background-image: url(/pic/stola.jpg);
+    background-image: url(/pic/IMGP5122.JPG);
     background-repeat: no-repeat;
-    background-position: 0 300px;
-    background-size: 100% 90%;
+    background-position: 0 -550px;
+    background-size: 100% 180%;
     color: white;
     margin: 0px;
 }
@@ -56,9 +56,11 @@ p {
     margin-bottom: 0px;
     margin-top: 1%;
 }
+div {
+    background-color: rgba(0, 0, 0, 0.6);
+}
 
 section {
-    background-color: rgba(0, 0, 0, 0.6);
     height: fit-content;
 }
 
@@ -84,33 +86,37 @@ ul {
 }
 
 .koncerty,
-.nahravky {
+.nahravky,
+.partneri {
     width: 50%;
     box-sizing: border-box;
     float: left;
-    min-height: 400px;
+    min-height: 200px;
     height: fit-content;  
     padding-left: 2%;
     padding-right: 2%;
     padding-bottom: 1%;
 }
-.nahravky>p {
+.nahravky>p,
+.partneri>p {
     padding: 1%;
     font-size: 1rem;
 }
 
 .koncerty>h2,
-.nahravky>h2 {
+.nahravky>h2,
+.partneri>h2 {
     font-size: 3rem;
 }
 
-.nahravky>p {
+.nahravky>p,
+.partneri>p {
     margin-top: -15px;
     padding-left: 1%;
 }
-.koncerty>p {
-    padding-right: 35%;
-}
+/*.koncerty>p {
+    padding-right: 15%;
+}*/
 
 footer {
     clear: both;
@@ -149,7 +155,8 @@ em {
     h1,
     h2,
     .koncerty>h2,
-    .nahravky>h2 {
+    .nahravky>h2,
+    .partneri>h2 {
 
         font-size: 5vw;
     }
@@ -179,7 +186,8 @@ em {
     }
 
     .koncerty,
-    .nahravky {
+    .nahravky,
+    .partneri {
         float: none;
         width: 100%;
         min-height: fit-content;
@@ -198,12 +206,18 @@ em {
         background-image: none;
     }
 
-    section {
-        /*background-image: url(pic/stola.jpg);*/
-        background-size: 250%;
-        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(pic/stola.jpg);
+    section.biografie {
+        background-size: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 1)), url(pic/IMGP5122.JPG);
         background-size: cover;
         background-position: center;
+        color: white;
+    }
+    section.partneri {
+        background-size: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.6)), url(pic/IMGP5122.JPG);
+        background-size: cover;
+        background-position: bottom;
         color: white;
     }
     footer {
@@ -223,7 +237,8 @@ em {
     h1,
     h2,
     .koncerty>h2,
-    .nahravky>h2 {
+    .nahravky>h2,
+    .partneri>h2 {
 
         font-size: 5vw;
     }
@@ -253,7 +268,8 @@ em {
     }
 
     .koncerty,
-    .nahravky {
+    .nahravky,
+    .partneri {
         float: none;
         width: 100%;
         min-height: fit-content;
@@ -269,9 +285,16 @@ em {
         background-image: none;
     }
 
-    section {
-        background-size: 250%;
-        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(pic/stola.jpg);
+    section.biografie {
+        background-size: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 1)), url(pic/IMGP5122.JPG);
+        background-size: cover;
+        background-position: center;
+        color: white;
+    }
+    section.partneri {
+        background-size: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.6)), url(pic/IMGP5122.JPG);
         background-size: cover;
         background-position: center;
         color: white;
