@@ -80,6 +80,10 @@ section:after {
     width: 100%;
     padding-bottom: 3%;
 }
+.biografie>h3 {
+    font-size: 3rem;
+    margin-left: 4%;
+}
 
 ul {
     list-style: none;
@@ -107,6 +111,9 @@ ul {
 .nahravky>h2,
 .partneri>h2 {
     font-size: 3rem;
+}
+.koncerty>h3 {
+    font-size: 2rem;
 }
 
 .nahravky>p,
@@ -159,6 +166,13 @@ em {
     .partneri>h2 {
 
         font-size: 5vw;
+    }
+    .biografie>h3 {
+        font-size: 5vw;
+        margin-left: 5%;
+    }
+    .koncerty>h3 {
+        font-size: 4vw;
     }
     
     h3 {
@@ -242,7 +256,13 @@ em {
 
         font-size: 5vw;
     }
-    
+    .biografie>h3 {
+        font-size: 5vw;
+        margin-left: 5%;
+    }
+    .koncerty>h3 {
+        font-size: 4vw;
+    }    
     h3 {
         font-size: 6vw;
     }
